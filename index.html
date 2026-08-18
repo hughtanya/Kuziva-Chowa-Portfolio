@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Rodrick Kuzivakwashe Chowa — Videographer, Editor and Broadcast Operator.">
+<title>Rodrick Chowa — Videographer & Editor</title>
+<style>
+:root{
+  --bg:#090a0d; --panel:#111318; --panel2:#17191f; --text:#f4f5f7;
+  --muted:#a8adb8; --line:rgba(255,255,255,.09); --accent:#c7a66a;
+  --max:1180px; --radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.container{width:min(calc(100% - 40px),var(--max));margin:auto}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(9,10,13,.76);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.navin{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;letter-spacing:.08em;font-size:.86rem}
+.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:28px;color:#c8cbd2;font-size:.9rem}
+.navlinks a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 19px;border:1px solid var(--line);border-radius:999px;font-weight:700;font-size:.88rem;transition:.25s}
+.btn.primary{background:#f2f1ed;color:#0b0c0f;border-color:#f2f1ed}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{border-color:rgba(199,166,106,.55);color:#e2c993}
+.hero{min-height:100vh;display:grid;align-items:center;padding:140px 0 80px;background:
+ radial-gradient(circle at 75% 30%,rgba(199,166,106,.12),transparent 28%),
+ radial-gradient(circle at 10% 70%,rgba(100,90,130,.12),transparent 28%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:80px;align-items:center}
+.kicker{color:var(--accent);text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;font-weight:800;margin-bottom:20px}
+h1{font-size:clamp(3.5rem,7vw,6.7rem);line-height:.94;letter-spacing:-.055em;max-width:850px}
+.hero p{color:var(--muted);font-size:1.08rem;max-width:680px;margin:28px 0 34px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.portrait-wrap{position:relative;display:flex;justify-content:center}
+.portrait{width:min(390px,80vw);aspect-ratio:1/1.15;object-fit:cover;border-radius:200px 200px 28px 28px;filter:saturate(.92);border:1px solid rgba(255,255,255,.12)}
+.portrait-wrap:after{content:"";position:absolute;inset:auto 10% -18px 10%;height:40px;background:rgba(199,166,106,.15);filter:blur(25px);z-index:-1}
+section{padding:110px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:45px}
+.eyebrow{font-size:.75rem;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);font-weight:800;margin-bottom:10px}
+h2{font-size:clamp(2.2rem,4vw,4rem);letter-spacing:-.04em;line-height:1}
+.lead{color:var(--muted);max-width:560px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.about-copy{font-size:1.16rem;color:#d6d9df}
+.about-copy strong{color:#fff}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fact{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:18px}
+.fact small{display:block;color:var(--muted);margin-bottom:5px}
+.fact b{font-size:1.05rem}
+.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.work{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.video{aspect-ratio:16/9;background:#000}
+.video iframe{width:100%;height:100%;border:0}
+.work-body{padding:25px}
+.work-num{font-size:.72rem;color:var(--accent);letter-spacing:.15em;font-weight:800}
+.work h3{font-size:1.35rem;margin:7px 0}
+.work p{color:var(--muted);font-size:.92rem;margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:.73rem;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:#cdd0d7}
+.experience{display:grid;gap:16px}
+.job{display:grid;grid-template-columns:210px 1fr;gap:40px;padding:30px 0;border-top:1px solid var(--line)}
+.job-date{color:var(--accent);font-size:.84rem;font-weight:700}
+.job h3{font-size:1.35rem}
+.job .company{color:#b9bec8;margin:2px 0 12px}
+.job ul{padding-left:18px;color:var(--muted)}
+.job li{margin:5px 0}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.skill{padding:25px;background:var(--panel);border:1px solid var(--line);border-radius:18px}
+.skill b{display:block;margin-bottom:5px}
+.skill span{color:var(--muted);font-size:.9rem}
+.credentials{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.credential{padding:28px;background:var(--panel);border:1px solid var(--line);border-radius:18px}
+.credential h3{margin-bottom:8px}
+.credential p{color:var(--muted)}
+.cta{padding:70px;background:linear-gradient(135deg,#15171c,#0e1014);border:1px solid var(--line);border-radius:30px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.cta p{color:var(--muted);max-width:600px}
+footer{padding:35px 0 55px;border-top:1px solid var(--line);color:#818691;font-size:.85rem}
+.footerin{display:flex;justify-content:space-between;gap:20px}
+@media(max-width:850px){
+ .navlinks{display:none}.hero-grid,.about-grid,.work-grid,.credentials{grid-template-columns:1fr}
+ .hero-grid{gap:45px}.portrait-wrap{order:-1}.portrait{width:270px}
+ .job{grid-template-columns:1fr;gap:8px}.skills{grid-template-columns:1fr 1fr}
+ .section-head{display:block}.section-head .lead{margin-top:15px}.cta{display:block}.cta .btn{margin-top:25px}
+}
+@media(max-width:560px){
+ .container{width:min(calc(100% - 28px),var(--max))}section{padding:75px 0}
+ h1{font-size:3.3rem}.facts,.skills{grid-template-columns:1fr}
+ .hero{padding-top:120px}.navin{height:65px}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="container navin">
+    <a class="logo" href="#">RODRICK<span>.</span>CHOWA</a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </div>
+    <a class="btn" href="https://drive.google.com/file/d/1rfDltrA9YPUFbp_db-kf2ern8aI_HB3c/view?usp=drivesdk" target="_blank">View CV ↗</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="kicker">Videographer · Editor · Broadcast Operator</div>
+      <h1>Visual stories.<br><em>Technical precision.</em></h1>
+      <p>Rodrick Kuzivakwashe Chowa is a videographer, editor and broadcast operator with experience across live production, studio operations, camera work, media playback and digital storytelling.</p>
+      <div class="actions">
+        <a class="btn primary" href="#work">Explore Selected Work ↓</a>
+        <a class="btn gold" href="mailto:kuzivakwashechowa@gmail.com">Get in touch</a>
+      </div>
+    </div>
+    <div class="portrait-wrap">
+      <img class="portrait" src="assets/rodrick-profile.jpg" alt="Rodrick Kuzivakwashe Chowa">
+    </div>
+  </div>
+</header>
+
+<section id="about">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">01 — Profile</div><h2>Built for the<br>production floor.</h2></div><p class="lead">A practical media professional combining creative storytelling with hands-on technical production capability.</p></div>
+  <div class="about-grid">
+   <p class="about-copy">Rodrick brings experience in <strong>live production, studio operations, camera operation, media playback and video editing</strong>. He works confidently with professional cameras, audio-visual systems, LED displays, projectors and media servers, while also handling post-production, colour grading, graphics and sound design.</p>
+   <div class="facts">
+    <div class="fact"><small>Based in</small><b>Harare / Mrewa, Zimbabwe</b></div>
+    <div class="fact"><small>Education</small><b>BA Media Studies (Honours)</b></div>
+    <div class="fact"><small>University</small><b>University of Namibia</b></div>
+    <div class="fact"><small>Driver's licence</small><b>Class 2</b></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="work">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">02 — Selected Work</div><h2>Work that speaks<br>for itself.</h2></div><p class="lead">A selection of video work supplied for this portfolio. Each piece can be opened directly on YouTube.</p></div>
+  <div class="work-grid">
+   <article class="work"><div class="video"><iframe src="https://www.youtube.com/embed/_nPvJouZKSU" title="Rodrick Chowa — Selected Work 01" allowfullscreen></iframe></div><div class="work-body"><span class="work-num">PROJECT 01</span><h3>Selected Production</h3><p>Video work demonstrating Rodrick's production and visual storytelling capability.</p><div class="tags"><span class="tag">Videography</span><span class="tag">Production</span><span class="tag">Editing</span></div></div></article>
+   <article class="work"><div class="video"><iframe src="https://www.youtube.com/embed/zJffp9HkkeU" title="Rodrick Chowa — Selected Work 02" allowfullscreen></iframe></div><div class="work-body"><span class="work-num">PROJECT 02</span><h3>Selected Production</h3><p>A second example from Rodrick's professional body of work.</p><div class="tags"><span class="tag">Camera</span><span class="tag">Storytelling</span><span class="tag">Post-production</span></div></div></article>
+   <article class="work"><div class="video"><iframe src="https://www.youtube.com/embed/59WCU2rEfOM" title="Rodrick Chowa — Selected Work 03" allowfullscreen></iframe></div><div class="work-body"><span class="work-num">PROJECT 03</span><h3>Selected Production</h3><p>Another production example highlighting practical media skills and visual execution.</p><div class="tags"><span class="tag">Videography</span><span class="tag">Editing</span><span class="tag">Digital Media</span></div></div></article>
+   <article class="work"><div class="video"><iframe src="https://www.youtube.com/embed/op8tBqmBcFw" title="Rodrick Chowa — Selected Work 04" allowfullscreen></iframe></div><div class="work-body"><span class="work-num">PROJECT 04</span><h3>Selected Production</h3><p>Featured work demonstrating versatility across media production environments.</p><div class="tags"><span class="tag">Broadcast</span><span class="tag">Production</span><span class="tag">Editing</span></div></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">03 — Experience</div><h2>A career across<br>media production.</h2></div><p class="lead">Experience spanning Zimbabwe and Namibia, from broadcast operations to commercial content creation.</p></div>
+  <div class="experience">
+   <div class="job"><div class="job-date">11/2024 — PRESENT<br>HARARE, ZIMBABWE</div><div><h3>Videographer & Editor</h3><div class="company">Rare Photography</div><ul><li>Capture video for events, interviews, marketing and promotional projects.</li><li>Operate professional video, audio and lighting equipment.</li><li>Edit short- and long-form content using Premiere Pro, Final Cut and DaVinci Resolve.</li><li>Apply graphics, sound design, colour grading and visual effects.</li></ul></div></div>
+   <div class="job"><div class="job-date">08/2022 — 09/2024<br>HARARE, ZIMBABWE</div><div><h3>Videographer & Photographer</h3><div class="company">Metro Visualz Media</div><ul><li>Produced photography and video for events, portraits, products and promotions.</li><li>Planned shoots through storyboards, shot lists, locations and creative concepts.</li><li>Edited using Adobe Lightroom, Photoshop and Premiere Pro.</li><li>Delivered polished content for social, web and print platforms.</li></ul></div></div>
+   <div class="job"><div class="job-date">10/2021 — 05/2022<br>HARARE, ZIMBABWE</div><div><h3>Video Editor & Camera Person</h3><div class="company">DSA Visuals</div><ul><li>Captured footage for events, interviews, commercials and live productions.</li><li>Operated cameras, stabilizers, tripods, drones and lighting equipment.</li><li>Managed audio recording, technical setups and production footage.</li></ul></div></div>
+   <div class="job"><div class="job-date">02/2019 — 09/2019<br>WINDHOEK, NAMIBIA</div><div><h3>Technical Operator, Producer & Presenter</h3><div class="company">Unam Radio</div><ul><li>Operated cameras, audio mixers and broadcast equipment for live and recorded shows.</li><li>Produced scripts and show rundowns, coordinated guests and programme flow.</li><li>Presented content, conducted interviews and edited audio/video for broadcast.</li></ul></div></div>
+   <div class="job"><div class="job-date">04/2019 — 05/2019<br>WINDHOEK, NAMIBIA</div><div><h3>Photographer & Social Media Journalist</h3><div class="company">Namibia Media Holdings</div><ul><li>Created photography, social media visuals and timely digital updates.</li><li>Covered events, conducted brief interviews and supported broadcast production.</li></ul></div></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">04 — Capabilities</div><h2>Creative skill.<br>Technical depth.</h2></div></div>
+  <div class="skills">
+   <div class="skill"><b>Camera Operation</b><span>Professional camera work, framing, exposure, focus and composition.</span></div>
+   <div class="skill"><b>Live Production</b><span>Broadcast operations, studio workflows, video switching and media playback.</span></div>
+   <div class="skill"><b>Video Editing</b><span>Adobe Premiere Pro and DaVinci Resolve for polished post-production.</span></div>
+   <div class="skill"><b>Colour & Visuals</b><span>Colour grading, graphics, Photoshop and visual effects.</span></div>
+   <div class="skill"><b>Technical Troubleshooting</b><span>Hands-on setup, monitoring and troubleshooting of production systems.</span></div>
+   <div class="skill"><b>Storytelling</b><span>Visual storytelling, interviews, digital content and audience-focused production.</span></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">05 — Education</div><h2>Foundation &<br>professional development.</h2></div></div>
+  <div class="credentials">
+   <div class="credential"><h3>BA Media Studies (Honours)</h3><p>University of Namibia · 2019 · Windhoek, Namibia</p><p style="margin-top:10px">Media theory, communication, journalism, digital production, storytelling, photography, videography, editing and multimedia reporting.</p></div>
+   <div class="credential"><h3>Professional Certificates</h3><p>Computer Organisation & Design · Fundamentals of Digital Marketing · Computer Organisations & Packages · Electronic Data Processing</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container">
+  <div class="cta">
+   <div><div class="eyebrow">06 — Contact</div><h2>Let's create something<br>worth watching.</h2><p style="margin-top:14px">Available for videography, editing, broadcast and digital production opportunities.</p></div>
+   <div class="actions">
+    <a class="btn primary" href="mailto:kuzivakwashechowa@gmail.com">Email Rodrick</a>
+    <a class="btn gold" href="https://www.linkedin.com/in/rodrick-chowa-61362612a" target="_blank">LinkedIn ↗</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="container footerin">
+  <span>© 2026 Rodrick Kuzivakwashe Chowa</span>
+  <span>Videographer · Editor · Broadcast Operator</span>
+ </div>
+</footer>
+</body>
+</html>
